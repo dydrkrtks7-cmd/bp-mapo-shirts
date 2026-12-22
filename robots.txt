@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://shirtsroom.site/sitemap.xml
-Sitemap: https://shirtsroom.site/sitemap-pages.xml
 Sitemap: https://shirtsroom.site/sitemap-index.xml
+
+Sitemap: https://shirtsroom.site/sitemap-pages.xml
