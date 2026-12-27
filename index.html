@@ -3,18 +3,18 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>마포 셔츠룸 견적 비교 — 두 견적 포함 항목·총액 계산</title>
- <meta name="description" content="마포·마포구 셔츠룸에서 받은 두 견적의 포함 항목과 인원 기준을 입력해 합계를 비교하세요. 조건 문의 010-6279-0862.">
+ <title>마포 셔츠룸 견적 계산기 | 1인당 가격과 단체 총액 비교</title>
+ <meta name="description" content="한 곳은 1인당, 다른 곳은 일행 전체 금액을 알려줬나요? 같은 인원으로 받은 두 견적에 별도 비용을 더해 총액 차이를 계산하세요. 문의 010-6279-0862.">
  <meta name="telephone" content="010-6279-0862">
  <link rel="canonical" href="https://shirtsroom.site/">
- <meta property="og:title" content="마포 셔츠룸 견적 비교 — 두 견적 포함 항목·총액 계산">
- <meta property="og:description" content="마포·마포구 셔츠룸에서 받은 두 견적의 포함 항목과 인원 기준을 입력해 합계를 비교하세요. 조건 문의 010-6279-0862.">
+ <meta property="og:title" content="마포 셔츠룸 견적 계산기 | 1인당 가격과 단체 총액 비교">
+ <meta property="og:description" content="한 곳은 1인당, 다른 곳은 일행 전체 금액을 알려줬나요? 같은 인원으로 받은 두 견적에 별도 비용을 더해 총액 차이를 계산하세요. 문의 010-6279-0862.">
  <meta property="og:type" content="website">
  <meta property="og:url" content="https://shirtsroom.site/">
  <meta property="og:image" content="og-image.svg">
  <meta name="twitter:card" content="summary">
- <meta name="twitter:title" content="마포 셔츠룸 가격 투명성 비교 | 찍먹과 종결">
- <meta name="twitter:description" content="직접 받은 견적을 같은 기준으로 비교하고 미확인 추가 항목을 구분하세요. 조건 문의 010-6279-0862.">
+ <meta name="twitter:title" content="마포 셔츠룸 견적 계산기 | 1인당 가격과 단체 총액 비교">
+ <meta name="twitter:description" content="한 곳은 1인당, 다른 곳은 일행 전체 금액을 알려줬나요? 같은 인원으로 받은 두 견적에 별도 비용을 더해 총액 차이를 계산하세요. 문의 010-6279-0862.">
  <meta name="twitter:image" content="og-image.svg">
  <script type="application/ld+json">
  {
@@ -86,8 +86,11 @@
  nav.open { display: flex; }
  }
  /* 히어로 */
+ .hero h1 { text-wrap: balance; }
+ .calculator-link { display: block; color: #194bc0; font-weight: 700; text-underline-offset: .3em; margin-bottom: 1.25rem; }
+ #quote-comparison { scroll-margin-top: 90px; }
  .hero {
- padding: 72px 0 48px;
+ padding: 48px 20px 32px; word-break: keep-all;
  border-bottom: 1px solid #111111;
  text-align: center;
  }
@@ -242,13 +245,14 @@
 
 <main>
  <section class="hero container">
- <span class="hero-badge">가격 투명성</span>
- <h1>마포 셔츠룸 견적 포함 항목 비교</h1>
- <p class="sub">금액이 불투명해지는 데는 몇 가지 정해진 이유가 있습니다. 그 지점을 알면 안내를 읽는 눈이 달라집니다.</p>
+ <span class="hero-badge">견적 계산기</span>
+ <h1>마포 셔츠룸 견적 비교<br>1인당 금액과 단체 총액</h1>
+ <p class="sub">1인당 금액은 인원수만큼 곱하고 단체 금액은 그대로 둡니다. 두 견적에 각각 별도 비용을 더해 보세요. 이용 시간과 포함 항목도 같아야 비교할 수 있습니다.</p>
+ <a class="calculator-link" href="#quote-comparison">두 견적 입력하기</a>
  <a href="tel:01062790862" class="hero-phone">010-6279-0862</a>
  </section>
 
- <section class="container" style="padding:28px 20px"><h2>셔츠룸 견적 두 개는 어떻게 비교하나요?</h2><p>두 견적은 총액만 나란히 놓지 말고 인원과 시간, 포함 항목을 같은 조건으로 맞춘 뒤 합계를 비교하세요. 포함 범위가 다르면 싼 견적이 실제로는 비쌀 수 있습니다.</p><table><thead><tr><th>확인 항목</th><th>비교할 때 맞출 조건</th></tr></thead><tbody><tr><td>인원·시간</td><td>두 견적이 같은 인원과 같은 이용 구간인지</td></tr><tr><td>포함 항목</td><td>기본에 들어간 항목이 각각 무엇인지</td></tr><tr><td>별도 항목</td><td>현장이나 연장 시 따로 붙는 항목이 있는지</td></tr><tr><td>총액</td><td>같은 조건으로 맞춘 뒤의 합계인지</td></tr></tbody></table><p>견적 자체를 처음 받는 단계라면 <a href="https://shirtsroom.shop/">마포 셔츠룸 대표 실장 견적 테이블에서 시간·인원·구성 기준</a>을 먼저 확인하세요.</p></section><section class="container section-gap" id="spec">
+<section class="container section-gap" id="spec">
  <h2 class="section-title">가격이 흐려지는 지점</h2>
  <div class="card-grid">
  <div class="card">
